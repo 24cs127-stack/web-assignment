@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Fundamentals of the World Wide Web</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f5f5f5;
+            color: #222;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1d2a44;
+        }
+
+        h2 {
+            background-color: #1d2a44;
+            color: white;
+            padding: 8px;
+            border-radius: 5px;
+        }
+
+        .box {
+            background-color: white;
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 6px;
+        }
+
+        .diagram {
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        .diagram div {
+            display: inline-block;
+            padding: 12px 20px;
+            margin: 5px;
+            border: 2px solid #1d2a44;
+            border-radius: 6px;
+            background-color: #eaf0fb;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #999;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #1d2a44;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Fundamentals of the World Wide Web</h1>
+
+    <!-- 1. Internet Overview -->
+    <div class="box">
+        <h2>1. Internet Overview</h2>
+
+        <p>
+            The Internet is a global network that connects millions of computers
+            together so they can share information using common rules called
+            protocols (TCP/IP).
+        </p>
+
+        <div class="diagram">
+            <div>Computer A</div>
+            &#8594;
+            <div>Internet</div>
+            &#8592;
+            <div>Computer B</div>
+        </div>
+    </div>
+
+
+    <!-- 2. Fundamental Computer Network Concepts -->
+    <div class="box">
+        <h2>2. Fundamental Computer Network Concepts</h2>
+
+        <ul>
+            <li>
+                <b>Node:</b>
+                Any device connected to a network (computer, phone, printer).
+            </li>
+
+            <li>
+                <b>IP Address:</b>
+                A unique number that identifies a device on a network.
+            </li>
+
+            <li>
+                <b>Protocol:</b>
+                A set of rules for communication, e.g. HTTP, FTP.
+            </li>
+
+            <li>
+                <b>Client-Server Model:</b>
+                A client requests data, a server provides it.
+            </li>
+        </ul>
+    </div>
+
+
+    <!-- 3. URL and its Structure -->
+    <div class="box">
+        <h2>3. URL and its Structure</h2>
+
+        <p>
+            A URL (Uniform Resource Locator) is the address of a resource on the web.
+        </p>
+
+        <div class="diagram">
+            <code>https://www.college.edu/admission.html</code>
+        </div>
+
+        <table>
+            <tr>
+                <th>Part</th>
+                <th>Example</th>
+                <th>Meaning</th>
+            </tr>
+
+            <tr>
+                <td>Protocol</td>
+                <td>https://</td>
+                <td>How the browser connects</td>
+            </tr>
+
+            <tr>
+                <td>Domain</td>
+                <td>www.college.edu</td>
+                <td>Address of the website</td>
+            </tr>
+
+            <tr>
+                <td>Path</td>
+                <td>/admission.html</td>
+                <td>The specific page</td>
+            </tr>
+        </table>
+    </div>
+
+
+    <!-- 4. Domain Name -->
+    <div class="box">
+        <h2>4. Domain Name</h2>
+
+        <p>
+            A domain name is an easy-to-remember name like
+            <b>college.edu</b> that represents a numeric IP address.
+            The Domain Name System (DNS) converts the domain name into
+            the correct IP address.
+        </p>
+    </div>
+
+
+    <!-- 5. Web Browsers and Web Servers -->
+    <div class="box">
+        <h2>5. Web Browsers and Web Servers</h2>
+
+        <table>
+            <tr>
+                <th>Web Browser</th>
+                <th>Web Server</th>
+            </tr>
+
+            <tr>
+                <td>
+                    Software used to view websites
+                    (Chrome, Firefox)
+                </td>
+
+                <td>
+                    Computer that stores and sends website files
+                    (Apache, Nginx)
+                </td>
+            </tr>
+        </table>
+    </div>
+
+
+    <!-- 6. Working Principle of a Website -->
+    <div class="box">
+        <h2>6. Working Principle of a Website</h2>
+
+        <ol>
+            <li>User types a URL in the browser.</li>
+
+            <li>
+                Browser sends a request to the web server.
+            </li>
+
+            <li>
+                Server sends back the HTML, CSS, and JS files.
+            </li>
+
+            <li>
+                Browser displays the webpage.
+            </li>
+        </ol>
+    </div>
+
+
+    <!-- 7. Client-side vs Server-side Scripting -->
+    <div class="box">
+        <h2>7. Client-side vs Server-side Scripting</h2>
+
+        <table>
+            <tr>
+                <th>Client-side</th>
+                <th>Server-side</th>
+            </tr>
+
+            <tr>
+                <td>Runs in the browser</td>
+                <td>Runs on the server</td>
+            </tr>
+
+            <tr>
+                <td>Examples: HTML, CSS, JavaScript</td>
+                <td>Examples: PHP, Python, Node.js</td>
+            </tr>
+
+            <tr>
+                <td>Used for validation, animation</td>
+                <td>Used for database, login, security</td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>

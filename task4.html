@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Grade Calculator</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 30px; }
+  input { margin: 5px; padding: 5px; width: 80px; }
+  button { margin-top: 10px; padding: 8px 20px; }
+  #result { margin-top: 15px; font-size: 18px; }
+</style>
+</head>
+<body>
+<h2>Student Grade Calculator</h2>
+Subject 1: <input type="number" id="m1"><br>
+Subject 2: <input type="number" id="m2"><br>
+Subject 3: <input type="number" id="m3"><br>
+Subject 4: <input type="number" id="m4"><br>
+Subject 5: <input type="number" id="m5"><br>
+<button onclick="calculate()">Calculate</button>
+<div id="result"></div>
+<script>
+function calculate() {
+  // Variables and data types
+  var m1 = Number(document.getElementById("m1").value);
+  var m2 = Number(document.getElementById("m2").value);
+  var m3 = Number(document.getElementById("m3").value);
+  var m4 = Number(document.getElementById("m4").value);
+  var m5 = Number(document.getElementById("m5").value);
+  // Literal
+  var passMark = 40;
+  // Operators
+  var total = m1 + m2 + m3 + m4 + m5;
+  var average = total / 5;
+  // Selection statement
+  var grade;
+  if (average >= 90) {
+    grade = "A+";
+  } else if (average >= 75) {
+    grade = "A";
+  } else if (average >= 60) {
+    grade = "B";
+  } else if (average >= 40) {
+    grade = "C";
+  } else {
+    grade = "F";
+  }
+ 
+  // Iteration statement - check pass/fail for each subject
+  var marks = [m1, m2, m3, m4, m5];
+  var status = "Pass";
+  for (var i = 0; i < marks.length; i++) {
+    if (marks[i] < passMark) {
+      status = "Fail";
+    }
+  }
+ 
+  document.getElementById("result").innerHTML =
+    "Total: " + total + "<br>" +
+    "Average: " + average.toFixed(2) + "<br>" +
+    "Grade: " + grade + "<br>" +
+    "Result: " + status;
+}
+</script>
+ 
+</body>
+</html>

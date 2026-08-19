@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Supermarket Bill</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 30px; }
+  input { margin: 5px; padding: 5px; width: 100px; }
+  button { margin-top: 10px; padding: 8px 20px; }
+  #bill { margin-top: 15px; font-size: 18px; }
+</style>
+</head>
+<body>
+<h2>Supermarket Bill Calculator</h2>
+Product 1 - Quantity: <input type="number" id="q1"> Price: <input type="number"
+        id="p1"><br>
+Product 2 - Quantity: <input type="number" id="q2"> Price: <input type="number"
+        id="p2"><br>
+Product 3 - Quantity: <input type="number" id="q3"> Price: <input type="number"
+        id="p3"><br>
+<button onclick="calculateBill()">Generate Bill</button>
+<div id="bill"></div>
+<script>
+function calculateBill() {
+  // Variables and data types
+  var q1 = Number(document.getElementById("q1").value);
+  var p1 = Number(document.getElementById("p1").value);
+  var q2 = Number(document.getElementById("q2").value);
+  var p2 = Number(document.getElementById("p2").value);
+  var q3 = Number(document.getElementById("q3").value);
+  var p3 = Number(document.getElementById("p3").value);
+  // Literals
+  var discountLimit = 2000;
+  var discountRate = 0.10;
+  // Operators
+  var amount1 = q1 * p1;
+  var amount2 = q2 * p2;
+  var amount3 = q3 * p3;
+  var total = amount1 + amount2 + amount3;
+  // Selection statement
+  var discount = 0;
+  if (total > discountLimit) {
+    discount = total * discountRate;
+  }
+  var finalAmount = total - discount;
+  document.getElementById("bill").innerHTML =
+    "Product 1 Amount: Rs. " + amount1 + "<br>" +
+    "Product 2 Amount: Rs. " + amount2 + "<br>" +
+    "Product 3 Amount: Rs. " + amount3 + "<br>" +
+    "Total: Rs. " + total + "<br>" +
+    "Discount: Rs. " + discount + "<br>" +
+    "<b>Final Payable Amount: Rs. " + finalAmount + "</b>";
+}
+</script>
+ 
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Fashion Store</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fdfdfd;
+  }
+  /* Background and border */
+  .hero {
+    background-color: #222;
+    background-image: linear-gradient(to right, #333, #555);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom: 5px solid gold;
+  }
+  /* Text effect */
+  .hero h1 {
+    font-size: 3em;
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.6);
+    letter-spacing: 3px;
+  }
+  /* CSS Animation */
+  .hero p {
+    animation: fadeIn 2s ease-in;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: gold;
+    color: #222;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+  }
+  .btn:hover {
+    background-color: orange;
+  }
+  /* Multiple column layout */
+  .about {
+    padding: 40px 30px;
+    column-count: 2;
+    column-gap: 30px;
+  }
+  /* Product cards */
+  .products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+  }
+  .card {
+    width: 220px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    background-color: white;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+  }
+  .card:hover {
+    transform: scale(1.05);
+  }
+  .card .box {
+    height: 150px;
+    background-color: #eee;
+    border-radius: 5px;
+    margin-bottom: 10px;
+  }
+  .price {
+    color: green;
+    font-weight: bold;
+  }
+  footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #222;
+    color: white;
+  }
+</style>
+</head>
+<body>
+<div class="hero">
+  <h1>STYLE HOUSE</h1>
+  <p>New Season Collection - Up to 40% Off</p>
+  <a href="#" class="btn">Shop Now</a>
+</div>
+<div class="about">
+  <h2>About Our Store</h2>
+  <p>Style House brings you the latest fashion trends at affordable prices.
+  Our collection is designed to make you feel confident and comfortable.
+  We use quality fabric and offer easy returns.</p>
+  <p>Follow us on social media to stay updated with our newest arrivals
+  and seasonal discounts every month.</p>
+</div>
+<div class="products">
+  <div class="card">
+    <div class="box"></div>
+    <h3>Cotton Shirt</h3>
+    <p class="price">Rs.999</p>
+  </div>
+  <div class="card">
+    <div class="box"></div>
+    <h3>Denim Jacket</h3>
+    <p class="price">Rs.1999</p>
+  </div>
+  <div class="card">
+    <div class="box"></div>
+    <h3>Summer Dress</h3>
+    <p class="price">Rs.1499</p>
+  </div>
+</div>
+ 
+<footer>
+  <p>&copy; 2026 Style House. All rights reserved.</p>
+</footer>
+ 
+</body>
+</html>

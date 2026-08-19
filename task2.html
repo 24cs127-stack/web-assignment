@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Admission Form</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+  }
+  .container {
+    max-width: 600px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+  }
+  h1 {
+    text-align: center;
+    color: #1d2a44;
+  }
+  label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+  }
+  input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  input[type="radio"], input[type="checkbox"] {
+    width: auto;
+    margin-right: 5px;
+  }
+  button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #1d2a44;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  video, audio {
+    width: 100%;
+    margin-top: 8px;
+  }
+  /* Responsive: on small screens, reduce padding */
+  @media (max-width: 500px) {
+    .container {
+      margin: 10px;
+      padding: 10px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Student Admission Form</h1>
+  <form>
+    <label for="name">Full Name</label>
+    <input type="text" id="name" placeholder="Enter your name" required>
+    <label for="dob">Date of Birth</label>
+    <input type="date" id="dob" required>
+    <label for="email">Email</label>
+    <input type="email" id="email" placeholder="you@example.com" required>
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" placeholder="10 digit number">
+    <label for="course">Course</label>
+    <select id="course">
+      <option>B.Sc Computer Science</option>
+      <option>B.Com</option>
+      <option>BBA</option>
+    </select>
+    <label>Gender</label>
+    <input type="radio" name="gender" id="male"> <label for="male"
+            style="display:inline;">Male</label>
+    <input type="radio" name="gender" id="female"> <label for="female"
+            style="display:inline;">Female</label>
+    <label>
+      <input type="checkbox" id="hostel" style="width:auto;"> Require Hostel Facility
+    </label>
+    <label for="photo">Upload Photo</label>
+    <input type="file" id="photo" accept="image/*">
+    <label>Sample Campus Video</label>
+    <video controls>
+      <source src="campus.mp4" type="video/mp4">
+      Your browser does not support video.
+    </video>
+    <label>Sample Audio Message</label>
+    <audio controls>
+      <source src="welcome.mp3" type="audio/mpeg">
+      Your browser does not support audio.
+    </audio>
+    <label for="address">Address</label>
+    <textarea id="address" rows="3"></textarea>
+    <button type="submit">Submit</button>
+  </form>
+</div>
+</body>
+</html>
